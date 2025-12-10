@@ -1,0 +1,763 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.12.2)  3 DEC 2025 12:08
+entering extended mode
+ \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/angar/bht/gsig/v2/main.tex
+(/home/angar/bht/gsig/v2/main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-14>
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (./bhtProtokoll.sty
+Package: bhtProtokoll 2021/10/01 v1.0 BHT Protokoll-Style
+ 2021/10/01 v1.0 BHT-Protokoll-Style, S. Tschirley, tschirley@beuth-hochschule.de (/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)) (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen151
+\ar@mcellbox=\box53
+\extrarowheight=\dimen152
+\NC@list=\toks18
+\extratabsurround=\skip51
+\backup@length=\skip52
+\ar@cellbox=\box54
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen153
+\TX@old@table=\dimen154
+\TX@old@col=\dimen155
+\TX@target=\dimen156
+\TX@delta=\dimen157
+\TX@cols=\count283
+\TX@ftn=\toks19
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count284
+\mult@box=\box55
+\multicol@leftmargin=\dimen158
+\c@unbalance=\count285
+\c@collectmore=\count286
+\doublecol@number=\count287
+\multicoltolerance=\count288
+\multicolpretolerance=\count289
+\full@width=\dimen159
+\page@free=\dimen160
+\premulticols=\dimen161
+\postmulticols=\dimen162
+\multicolsep=\skip53
+\multicolbaselineskip=\skip54
+\partial@page=\box56
+\last@line=\box57
+\mc@boxedresult=\box58
+\maxbalancingoverflow=\dimen163
+\mult@rightbox=\box59
+\mult@grightbox=\box60
+\mult@firstbox=\box61
+\mult@gfirstbox=\box62
+\@tempa=\box63
+\@tempa=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\c@minrows=\count290
+\c@columnbadness=\count291
+\c@finalcolumnbadness=\count292
+\last@try=\dimen164
+\multicolovershoot=\dimen165
+\multicolundershoot=\dimen166
+\mult@nat@firstbox=\box99
+\colbreak@box=\box100
+\mc@col@check@num=\count293
+\g__mc_curr_col_int=\count294
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks20
+\inpenc@posthook=\toks21
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2025/11/23 v25.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count295
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2050.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2052.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2054.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2055.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2056.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2058.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2083.
+\U@D=\dimen167
+\l@unhyphenated=\language90
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count296
+Package babel Info: Importing font and identification data for ngermanb
+(babel)             from babel-und.ini. Reported on input line 4298.
+
+
+Package babel Warning: From babel-und.ini:
+(babel)                Unknown language or deprecated name ('ngermanb').
+(babel)                Falling back locale tag to 'und'.
+(babel)                Reported on input line 4298.
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/babel-german/ngermanb.ldf
+Language: ngermanb 2024/12/10 v2.15 German support for babel (post-1996 orthography)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/invalid/babel-ngerman.tex
+Package babel Info: Importing font and identification data for ngerman
+(babel)             from babel-de.ini. Reported on input line 15.
+)
+Package babel Info: Making " an active character on input line 122.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/ae/ae.sty
+Package: ae 2001/02/12 1.3 Almost European Computer Modern
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/pifont.sty
+Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
+LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/psnfss/upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/libertine/libertine.sty
+Package: libertine 2024/04/23 (Bob Tennent) Supports Libertine and Biolinum fonts for all LaTeX engines.
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks22
+\XKV@tempa@toks=\toks23
+\XKV@tempb@toks=\toks24
+)
+\XKV@depth=\count297
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+LaTeX Font Info:    Trying to load font information for T1+aer on input line 116.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/ae/t1aer.fd
+File: t1aer.fd 1997/11/16 Font definitions for T1/aer.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/fontaxes/fontaxes.sty
+Package: fontaxes 2025-05-24 v2.0.1 Font selection axes (deprecated)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/figureversions/figureversions.sty
+Package: figureversions 2025-04-29 v1.0.1 Figure versions
+))
+LaTeX Info: Redefining \oldstylenums on input line 485.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/libertine/LinLibertine_I.tex)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks25
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip55
+
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks26
+\ex@=\dimen168
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen169
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count298
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count299
+\leftroot@=\count300
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count301
+\DOTSCASE@=\count302
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box101
+\strutbox@=\box102
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen170
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count303
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count304
+\dotsspace@=\muskip17
+\c@parentequation=\count305
+\dspbrk@lvl=\count306
+\tag@help=\toks27
+\row@=\count307
+\column@=\count308
+\maxfields@=\count309
+\andhelp@=\toks28
+\eqnshift@=\dimen171
+\alignsep@=\dimen172
+\tagshift@=\dimen173
+\tagwidth@=\dimen174
+\totwidth@=\dimen175
+\lineht@=\dimen176
+\@envbody=\toks29
+\multlinegap=\skip56
+\multlinetaggap=\skip57
+\mathdisplay@stack=\toks30
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip58
+\f@nch@offset@elh=\skip59
+\f@nch@offset@erh=\skip60
+\f@nch@offset@olh=\skip61
+\f@nch@offset@orh=\skip62
+\f@nch@offset@elf=\skip63
+\f@nch@offset@erf=\skip64
+\f@nch@offset@olf=\skip65
+\f@nch@offset@orf=\skip66
+\f@nch@height=\skip67
+\f@nch@footalignment=\skip68
+\f@nch@widthL=\skip69
+\f@nch@widthC=\skip70
+\f@nch@widthR=\skip71
+\@temptokenb=\toks31
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
+Package: matlab-prettifier 2014/06/19 v0.3 A package for prettyprinting Matlab source code
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count310
+\lst@gtempboxa=\box103
+\lst@token=\toks32
+\lst@length=\count311
+\lst@currlwidth=\dimen177
+\lst@column=\count312
+\lst@pos=\count313
+\lst@lostspace=\dimen178
+\lst@width=\dimen179
+\lst@newlines=\count314
+\lst@lineno=\count315
+\lst@maxwidth=\dimen180
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count316
+\lst@skipnumbers=\count317
+\lst@framebox=\box104
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+\netBracketCount@mlpr=\count318
+\blkLvl@mlpr=\count319
+\blkLvlAtClassdef@mlpr=\count320
+\emHeight@mlpr=\skip72
+\jayDepth@mlpr=\skip73
+\sectionRuleOffset@mlpr=\skip74
+\toks@mlpr=\toks33
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/comment/comment.sty
+\CommentStream=\write3
+ Excluding comment 'comment') (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+LaTeX Font Info:    Trying to load font information for T1+LinuxLibertineT-TLF on input line 116.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/libertine/T1LinuxLibertineT-TLF.fd
+File: T1LinuxLibertineT-TLF.fd 2017/03/20 (autoinst) Font definitions for T1/LinuxLibertineT-TLF.
+)
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 10.95pt on input line 116.
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count321
+) (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 42.
+LaTeX Font Info:    ... okay on input line 42.
+ (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count322
+\scratchdimen=\dimen181
+\scratchbox=\box105
+\nofMPsegments=\count323
+\nofMParguments=\count324
+\everyMPshowfont=\toks34
+\MPscratchCnt=\count325
+\MPscratchDim=\dimen182
+\MPnumerator=\count326
+\makeMPintoPDFobject=\count327
+\everyMPtoPDFconversion=\toks35
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/grfext/grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+Package babel Info: 'ngerman' activates 'ngerman' shorthands.
+(babel)             Reported on input line 42.
+\c@mv@tabular=\count328
+\c@mv@boldtabular=\count329
+\c@lstlisting=\count330
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
+(Font)              scaled to size 10.95pt on input line 45.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 17.28pt on input line 45.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 12.0pt on input line 45.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 45.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 45.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+<BHT-Logo-Vertikal.pdf, id=1, 53.01094pt x 126.0707pt>
+File: BHT-Logo-Vertikal.pdf Graphic file (type pdf)
+<use BHT-Logo-Vertikal.pdf>
+Package pdftex.def Info: BHT-Logo-Vertikal.pdf  used on input line 45.
+(pdftex.def)             Requested size: 68.28583pt x 162.40486pt.
+
+Overfull \hbox (3.65071pt too wide) in paragraph at lines 45--45
+[]   [] 
+ []
+
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 14.4pt on input line 48.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
+(Font)              scaled to size 14.4pt on input line 48.
+No file main.toc.
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+[1
+
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/libertine/lbtn_nh77jq.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc} <./BHT-Logo-vertikal.pdf>]
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
+(Font)              scaled to size 12.0pt on input line 58.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+LaTeX Font Info:    Trying to load font information for T1+LinuxLibertineMonoT-TLF on input line 60.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/libertine/T1LinuxLibertineMonoT-TLF.fd
+File: T1LinuxLibertineMonoT-TLF.fd 2019/05/20 (autoinst) Font definitions for T1/LinuxLibertineMonoT-TLF.
+)
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10.95> not available
+(Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried instead on input line 60.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
+(Font)              scaled to size 10.95pt on input line 60.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10> not available
+(Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried instead on input line 60.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
+(Font)              scaled to size 10.0pt on input line 60.
+ (./v2/v2514.m
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 10.0pt on input line 1.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 6.0pt on input line 1.
+)
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sl' in size <10.95> not available
+(Font)              Font shape `T1/LinuxLibertineT-TLF/m/it' tried instead on input line 61.
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
+(Font)              scaled to size 10.95pt on input line 61.
+<BHT-Elements-horizontal.pdf, id=14, 162.11595pt x 33.12508pt>
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 61.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+ [2
+
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/libertine/lbtn_dhi6qf.enc} <./BHT-Elements-horizontal.pdf>]
+<v2/v2514f1.pdf, id=21, page=1, 665.48625pt x 277.035pt>
+File: v2/v2514f1.pdf Graphic file (type pdf)
+<use v2/v2514f1.pdf, page 1>
+Package pdftex.def Info: v2/v2514f1.pdf , page1 used on input line 64.
+(pdftex.def)             Requested size: 341.43436pt x 142.13564pt.
+<v2/v2514f2.pdf, id=22, page=1, 668.4975pt x 277.035pt>
+File: v2/v2514f2.pdf Graphic file (type pdf)
+<use v2/v2514f2.pdf, page 1>
+Package pdftex.def Info: v2/v2514f2.pdf , page1 used on input line 69.
+(pdftex.def)             Requested size: 341.43436pt x 141.49733pt.
+<v2/v2514f3.pdf, id=23, page=1, 672.5125pt x 277.035pt>
+File: v2/v2514f3.pdf Graphic file (type pdf)
+<use v2/v2514f3.pdf, page 1>
+Package pdftex.def Info: v2/v2514f3.pdf , page1 used on input line 74.
+(pdftex.def)             Requested size: 341.43436pt x 140.65189pt.
+<v2/v2514f4.pdf, id=24, page=1, 672.5125pt x 277.035pt>
+File: v2/v2514f4.pdf Graphic file (type pdf)
+<use v2/v2514f4.pdf, page 1>
+Package pdftex.def Info: v2/v2514f4.pdf , page1 used on input line 79.
+(pdftex.def)             Requested size: 341.43436pt x 140.65189pt.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<v2/v2514f5.pdf, id=25, page=1, 672.5125pt x 277.035pt>
+File: v2/v2514f5.pdf Graphic file (type pdf)
+<use v2/v2514f5.pdf, page 1>
+Package pdftex.def Info: v2/v2514f5.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 341.43436pt x 140.65189pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<v2/v2514f6.pdf, id=26, page=1, 672.5125pt x 277.035pt>
+File: v2/v2514f6.pdf Graphic file (type pdf)
+<use v2/v2514f6.pdf, page 1>
+Package pdftex.def Info: v2/v2514f6.pdf , page1 used on input line 89.
+(pdftex.def)             Requested size: 341.43436pt x 140.65189pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<v2/v2514f7.pdf, id=27, page=1, 672.5125pt x 277.035pt>
+File: v2/v2514f7.pdf Graphic file (type pdf)
+<use v2/v2514f7.pdf, page 1>
+Package pdftex.def Info: v2/v2514f7.pdf , page1 used on input line 94.
+(pdftex.def)             Requested size: 341.43436pt x 140.65189pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+Package babel Info: 'ngerman' activates 'ngerman' shorthands.
+(babel)             Reported on input line 98.
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 98.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+[3{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/libertine/lbtn_7grukw.enc}
+
+ <./v2/v2514f1.pdf> <./v2/v2514f2.pdf> <./v2/v2514f3.pdf>]
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 98.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+ [4 <./v2/v2514f4.pdf> <./v2/v2514f5.pdf> <./v2/v2514f6.pdf> <./v2/v2514f7.pdf>] (./Labor2_5_5.m
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 48.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+ [5
+
+])
+Package epstopdf Info: Source file: <Figure_55a.eps>
+(epstopdf)                    date: 2025-12-02 15:19:18
+(epstopdf)                    size: 82506 bytes
+(epstopdf)             Output file: <Figure_55a-eps-converted-to.pdf>
+(epstopdf)             Command: <epstopdf --outfile=Figure_55a-eps-converted-to.pdf Figure_55a.eps>
+(epstopdf)             \includegraphics on input line 111.
+runsystem(epstopdf --outfile=Figure_55a-eps-converted-to.pdf Figure_55a.eps)...executed.
+
+Package epstopdf Info: Result file: <Figure_55a-eps-converted-to.pdf>.
+
+
+/home/angar/bht/gsig/v2/main.tex:111: Package pdftex.def Error: File `Figure_55a-eps-converted-to.pdf' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.111 ...th=0.8\textwidth, page=1]{Figure_55a.eps}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Package epstopdf Info: Source file: <Figure_55c.eps>
+(epstopdf)                    date: 2025-12-02 15:19:18
+(epstopdf)                    size: 83026 bytes
+(epstopdf)             Output file: <Figure_55c-eps-converted-to.pdf>
+(epstopdf)             Command: <epstopdf --outfile=Figure_55c-eps-converted-to.pdf Figure_55c.eps>
+(epstopdf)             \includegraphics on input line 131.
+runsystem(epstopdf --outfile=Figure_55c-eps-converted-to.pdf Figure_55c.eps)...executed.
+
+Package epstopdf Info: Result file: <Figure_55c-eps-converted-to.pdf>.
+
+/home/angar/bht/gsig/v2/main.tex:131: Package pdftex.def Error: File `Figure_55c-eps-converted-to.pdf' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.131 ...th=0.8\textwidth, page=1]{Figure_55c.eps}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 134.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+[6]
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 134.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+ [7] (./Labor2_5_6.m)
+Package epstopdf Info: Source file: <Figure_56a.eps>
+(epstopdf)                    date: 2025-12-02 15:19:18
+(epstopdf)                    size: 1412852 bytes
+(epstopdf)             Output file: <Figure_56a-eps-converted-to.pdf>
+(epstopdf)             Command: <epstopdf --outfile=Figure_56a-eps-converted-to.pdf Figure_56a.eps>
+(epstopdf)             \includegraphics on input line 152.
+runsystem(epstopdf --outfile=Figure_56a-eps-converted-to.pdf Figure_56a.eps)...executed.
+
+Package epstopdf Info: Result file: <Figure_56a-eps-converted-to.pdf>.
+
+
+/home/angar/bht/gsig/v2/main.tex:152: Package pdftex.def Error: File `Figure_56a-eps-converted-to.pdf' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.152 ...th=0.8\textwidth, page=1]{Figure_56a.eps}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 154.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+[8
+
+]
+
+LaTeX Warning: File `Figure_56a_zoom.eps' not found on input line 157.
+
+Package epstopdf Info: Source file: <Figure_56a_zoom.eps>
+(epstopdf)             Output file: <Figure_56a_zoom-eps-converted-to.pdf>
+(epstopdf)             Command: <epstopdf --outfile=Figure_56a_zoom-eps-converted-to.pdf Figure_56a_zoom.eps>
+(epstopdf)             \includegraphics on input line 157.
+Package epstopdf Info: Output file is already uptodate.
+
+/home/angar/bht/gsig/v2/main.tex:157: Package pdftex.def Error: File `Figure_56a_zoom-eps-converted-to.pdf' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.157 ...8\textwidth, page=1]{Figure_56a_zoom.eps}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 160.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+[9]
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 160.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+ [10]
+LaTeX Font Info:    Trying to load font information for TS1+LinuxLibertineT-TLF on input line 170.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/libertine/TS1LinuxLibertineT-TLF.fd
+File: TS1LinuxLibertineT-TLF.fd 2017/03/20 (autoinst) Font definitions for TS1/LinuxLibertineT-TLF.
+)
+LaTeX Font Info:    Font shape `TS1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 10.95pt on input line 170.
+
+
+LaTeX Warning: File `Figure_56c_zoom.eps' not found on input line 174.
+
+Package epstopdf Info: Source file: <Figure_56c_zoom.eps>
+(epstopdf)             Output file: <Figure_56c_zoom-eps-converted-to.pdf>
+(epstopdf)             Command: <epstopdf --outfile=Figure_56c_zoom-eps-converted-to.pdf Figure_56c_zoom.eps>
+(epstopdf)             \includegraphics on input line 174.
+Package epstopdf Info: Output file is already uptodate.
+
+/home/angar/bht/gsig/v2/main.tex:174: Package pdftex.def Error: File `Figure_56c_zoom-eps-converted-to.pdf' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.174 ...8\textwidth, page=1]{Figure_56c_zoom.eps}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+File: BHT-Elements-horizontal.pdf Graphic file (type pdf)
+<use BHT-Elements-horizontal.pdf>
+Package pdftex.def Info: BHT-Elements-horizontal.pdf  used on input line 186.
+(pdftex.def)             Requested size: 81.05777pt x 16.56248pt.
+[11
+
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/libertine/lbtn_naooyc.enc}]
+LaTeX Info: Symbol \textlangle not provided by
+            font family LinuxLibertineT-TLF in TS1 encoding.
+            Default family used instead on input line 188.
+LaTeX Info: Symbol \textrangle not provided by
+            font family LinuxLibertineT-TLF in TS1 encoding.
+            Default family used instead on input line 188.
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--209
+
+ []
+
+
+! Package Listings Error: File `Sinussignal(.m)' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: m)
+
+Enter file name: 
+/home/angar/bht/gsig/v2/main.tex:213: Emergency stop.
+<read *> 
+         
+l.213 ...left,style=Matlab-Pyglike]{Sinussignal.m}
+                                                  ^^M
+*** (cannot \read from terminal in nonstop modes)
+
+ 
+Here is how much of TeX's memory you used:
+ 9794 strings out of 467538
+ 161079 string characters out of 5419552
+ 1036383 words of memory out of 5000000
+ 38497 multiletter control sequences out of 15000+600000
+ 689533 words of font info for 87 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 77i,15n,97p,310b,2239s stack positions out of 10000i,1000n,20000p,200000b,200000s
+/home/angar/bht/gsig/v2/main.tex:213:  ==> Fatal error occurred, no output PDF file produced!

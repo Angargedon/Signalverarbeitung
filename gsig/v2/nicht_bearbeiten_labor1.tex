@@ -1,0 +1,1266 @@
+%https://detexify.kirelabs.org/classify.html
+
+%% Basierend auf: Protokoll-Beispiel für den Kurs "Grundlagen der Signalverarbeitung"
+
+\documentclass[11pt, a4paper]{article}
+
+%\usepackage{bhtProtokoll,amsmath,amssymb,amsfonts}
+\usepackage{matlab-prettifier}
+\usepackage{bhtProtokoll}
+\usepackage{graphicx} 
+\usepackage{comment}
+
+%% Titel belegen
+\date{\today}
+
+\labtitle {Labor Signalverarbeitung}
+\title{Laborübung 1}
+\subtitle{Einführung in Matlab/Octave und Signaltheorie}
+
+\author{Anton Blum - Matr. Nr.: 950891\\ Leonel Richcard Djougue Lekeufack - Matr. Nr.: 948041\\ Angar Ebrahim Khl - Matr. Nr.: 922101}
+
+\supervisor{Prof.~Dr.-Ing.~W.~Kesseler}
+
+% Beginn Dokument
+\begin{document}
+
+\thispagestyle{empty}
+\maketitle
+\pagestyle{fancy}
+\vspace{1cm}
+\tableofcontents
+
+\clearpage
+
+\setcounter{section}{2} % In den Kapiteln 1..2 gab es keine Aufgaben
+\section{Matlab und Octave}
+\setcounter{subsection}{2}
+\subsection{Aufgabenteil Vektoren und Matrizen}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{handschriftlich_Gsv_Lab1_251029_110929.pdf}
+    \caption{handschriftliche Lösung Teil 1}
+\end{figure}
+\clearpage
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=2]{handschriftlich_Gsv_Lab1_251029_110929.pdf}
+    \caption{handschriftliche Lösung Teil 2}
+\end{figure}
+
+
+\subsubsection{Skalar mal Vektor}
+Überprüfung mit Matlab:
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a331.m}
+Matlab liefert als Ergebis:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+>> Code_f_Lsg_Protokoll
+>> Labor1a331
+
+x =
+
+       1/16    
+       2/7     
+       3       
+
+
+y =
+
+       4       
+       5       
+       6       
+
+
+a =
+
+       1/5     
+
+
+z1 =
+
+       1/80    
+       2/35    
+       3/5     
+
+
+z2 =
+
+       1/80           2/35           3/5     
+
+
+w1 =
+
+       4/5     
+       1       
+       6/5     
+
+
+w2 =
+
+       4/5            1              6/5     
+      
+\end{lstlisting}
+Die Lösungen stimmen überein.
+
+
+
+\subsubsection{Vektor mal Vektor}
+Überprüfung mit Matlab:
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a332.m}
+Matlab liefert als Ergebis:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+>> Labor1a332
+
+x =
+
+       1/16    
+       2/7     
+       3       
+
+
+y =
+
+       4       
+       5       
+       6       
+
+
+z1 =
+
+       1/4     
+      10/7     
+      18       
+
+
+z2 =
+
+     551/28    
+
+
+z3 =
+
+       1/4            5/16           3/8     
+       8/7           10/7           12/7     
+      12             15             18       
+
+\end{lstlisting}
+Die Lösungen stimmen überein.
+
+\subsubsection{Vektor mal Matrix - A}
+Überprüfung mit Matlab:
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a333.m}
+Matlab liefert als Ergebis:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+>> Labor1a333
+
+x =
+
+       1       
+       2       
+       3       
+
+
+y =
+
+       1              4       
+       2              5       
+       3              6       
+
+
+Z =
+
+      14             32       
+
+\end{lstlisting}
+Die Lösungen stimmen überein.
+\clearpage
+
+\subsubsection{Vektor mal Matrix - B}
+Überprüfung mit Matlab:
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a334.m}
+Matlab liefert als Ergebis:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+>> Labor1a334
+
+x =
+
+       1/2      +    1/2i    
+      -1/2      -    1/2i    
+       1/2      -    1/2i    
+
+
+y =
+
+       1              4       
+       2              5       
+       3              6       
+
+
+Z =
+
+       1        +    2i             5/2      +    7/2i    
+
+\end{lstlisting}
+Die Lösungen stimmen überein.
+\clearpage
+
+\section{Signaldarstellung}
+\subsection{Aufgabenteil Signaldarstellungen und Kennwerte}
+\subsubsection{A-periodische Signale}
+Gegeben ist das Signal s(t). Es wird in Matlab wie folgt definiert:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a411.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_411.eps}
+    \caption{s(t)}
+\end{figure}
+\clearpage
+
+\textbf{a) s(-t)}
+Hier erfolgt eine Spiegelung des Signals an der y-Achse. Die Funktionswerte
+bleiben erhalten, jedoch werden die Zeitwerte negativ.
+Überprüfung der Signalverläufe in Matlab:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a411a.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_411a.eps}
+    \caption{s(-t)}
+\end{figure}
+\clearpage
+
+\textbf{b) s(t+2)}
+Verschiebung des Signals um 2 Einheiten nach links:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a411b.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_411b.eps}
+    \caption{s(t+2)}
+\end{figure}
+\clearpage
+\textbf{c) s(2t+2)}
+Skalierung des Signals s(t) mit Faktor 2 und eine Verschiebung um 2
+Einheiten nach links:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a411c.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_411c.eps}
+    \caption{s(2t+2)}
+\end{figure}
+\clearpage
+
+\textbf{d) s(1-3t)}
+Kombination aus einer Spiegelung, einer Skalierung um den Faktor 3 und einer Verschiebung:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a411d.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_411d.eps}
+    \caption{s(1-3t)}
+\end{figure}
+
+\subsubsection{Periodische Signale}
+\textbf{a) formale Signalbeschreibungen}\newline
+$s_1(t)$ :
+Das Signal springt bei $t = 0$ auf 1. Danach beginnt es abzufallen und erreicht die $x$-Achse bei einem Wert von $t=3$. Das Signal bleibt anschließend für 3s auf der x-Achse. Bei $t=6$ springt das Signal wieder auf 1 und fällt dann wieder ab bis auf 0 bei $t=9$. Dann bleibt es wieder für 3s auf der x-Achse.\newline
+\[
+s_1(t)
+= \left(1 - \frac{t}{3}\right)\,\bigl[\sigma(t) - \sigma(t-3)\bigr]
++ \left(1 - \frac{t-6}{3}\right)\,\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\]
+\newline
+$s_2(t)$ : Bei $t=0$ fängt das Signal an zu steigen bis auf 1 zum Zeitpunkt $t=3$. Dann springt das Signal auf 0 und bleibt dort für 3s. Zum Zeitpunkt $t=6$ fängt es wieder an zu steigen bis auf 1 zum Zeitpunkt $t=9$, wo es wieder auf null springt und für 3s auf der x-Achse liegt.\newline
+\[
+s_2(t)
+= \frac{t}{3}\,\bigl[\sigma(t) - \sigma(t-3)\bigr]
++ \frac{t-6}{3}\,\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\]
+\newline
+
+\textbf{b) Berechnungen}
+\textbf{Summe $s_s(t) = s_1(t) + s_2(t)$}
+
+Zunächst allgemein:
+
+\[
+\begin{aligned}
+s_s(t)
+&= s_1(t) + s_2(t)\\[4pt]
+&= \left(1 - \frac{t}{3}\right)\bigl[\sigma(t) - \sigma(t-3)\bigr]
+ + \left(1 - \frac{t-6}{3}\right)\bigl[\sigma(t-6) - \sigma(t-9)\bigr]\\
+&\quad + \frac{t}{3}\bigl[\sigma(t) - \sigma(t-3)\bigr]
+       + \frac{t-6}{3}\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\end{aligned}
+\]
+
+Wir fassen die Terme mit denselben Stufenfunktionen zusammen:
+
+\[
+\begin{aligned}
+s_s(t)
+&= \Bigl[\left(1 - \frac{t}{3}\right) + \frac{t}{3}\Bigr]\bigl[\sigma(t) - \sigma(t-3)\bigr]\\
+&\quad + \Bigl[\left(1 - \frac{t-6}{3}\right) + \frac{t-6}{3}\Bigr]\bigl[\sigma(t-6) - \sigma(t-9)\bigr]\\[4pt]
+&= 1\cdot\bigl[\sigma(t) - \sigma(t-3)\bigr]
+ + 1\cdot\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\end{aligned}
+\]
+
+Also:
+
+\[
+\boxed{
+s_s(t) = s_1(t) + s_2(t)
+= \bigl[\sigma(t) - \sigma(t-3)\bigr]
++ \bigl[\sigma(t-6) - \sigma(t-9)\bigr]
+}
+\]
+
+\bigskip
+
+\textbf{Differenz $s_d(t) = s_1(t) - s_2(t)$}
+
+Zunächst allgemein:
+
+\[
+\begin{aligned}
+s_d(t)
+&= s_1(t) - s_2(t)\\[4pt]
+&= \left(1 - \frac{t}{3}\right)\bigl[\sigma(t) - \sigma(t-3)\bigr]
+ + \left(1 - \frac{t-6}{3}\right)\bigl[\sigma(t-6) - \sigma(t-9)\bigr]\\
+&\quad - \frac{t}{3}\bigl[\sigma(t) - \sigma(t-3)\bigr]
+       - \frac{t-6}{3}\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\end{aligned}
+\]
+
+Wieder Terme zusammenfassen:
+
+\[
+\begin{aligned}
+s_d(t)
+&= \Bigl[\left(1 - \frac{t}{3}\right) - \frac{t}{3}\Bigr]\bigl[\sigma(t) - \sigma(t-3)\bigr]\\
+&\quad + \Bigl[\left(1 - \frac{t-6}{3}\right) - \frac{t-6}{3}\Bigr]\bigl[\sigma(t-6) - \sigma(t-9)\bigr]\\[4pt]
+&= \left(1 - \frac{2t}{3}\right)\bigl[\sigma(t) - \sigma(t-3)\bigr]
+ + \left(1 - \frac{2(t-6)}{3}\right)\bigl[\sigma(t-6) - \sigma(t-9)\bigr].
+\end{aligned}
+\]
+
+Damit:
+
+\[
+\boxed{
+s_d(t) = s_1(t) - s_2(t)
+= \left(1 - \frac{2t}{3}\right)\bigl[\sigma(t) - \sigma(t-3)\bigr]
++ \left(1 - \frac{2(t-6)}{3}\right)\bigl[\sigma(t-6) - \sigma(t-9)\bigr]
+}
+\]
+
+\textbf{c) Beschreibung und Darstellung in Matlab}\newline
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a412c.m}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_412c.eps}
+    \caption{Summen- und Differenzsignal}
+\end{figure}
+\newpage
+
+\subsubsection{Kontinuierliche Signale}
+% hier kommt alles zu 4.1.3
+
+\textbf{a)} \\[10pt]
+
+\textbf{Fall 1:}
+\begin{equation}
+    s(t)=cos[\frac{\pi}{3}*(t-0)+2 \pi] \\[10pt]
+    \nonumber
+\end{equation}
+\begin{equation}
+    Periodendauer(T_0)=\frac{2\pi}{\frac{\pi}{3}}=3\cdot2=6s
+    \nonumber
+\end{equation}
+\begin{equation}
+    Frequenz(f_0)=\frac{1}{T_0}=\frac{1}{6s}Hz
+    \nonumber
+\end{equation}2 \\[10pt]
+
+\textbf{Fall 2:}
+\begin{equation}
+    s(t)=cos[\frac{3\pi}{4}\cdot(t-\frac{1}{2})+\frac{\pi}{4}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    Periodendauer(T_0) = \frac{2\pi}{\frac{3\pi}{4}}=\frac{8}{3}s
+    \nonumber
+\end{equation}
+\begin{equation}
+    Frequenz(f_0)=\frac{1}{\frac{8}{3}}=\frac{3}{8}Hz
+    \nonumber
+\end{equation} \\[10pt]
+
+\textbf{Fall3:}
+\begin{equation}
+    s(t)=cos[\frac{3}{4}\cdot(t-\frac{1}{2})+\frac{1}{4}]
+    \nonumber
+\end{equation} 
+\begin{equation}
+    Pediodendauer(T_0)=\frac{2\pi}{\frac{3}{4}}=\frac{8\pi}{3}s
+    \nonumber
+\end{equation}
+\begin{equation}
+    Frequenz(f_0)=\frac{1}{\frac{8\pi}{3}}=\frac{3}{8\pi}Hz
+\end{equation}\\[10pt]
+
+
+\textbf{b)}\\[10pt]
+
+\textbf{Fall 1:}
+\begin{equation}
+    s_1(t)=cos[\frac{\pi}{3}\cdot(t-0)+2\pi]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =cos(\frac{\pi}{3}t+2\pi)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =cos(\frac{\pi}{3}t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(\frac{\pi}{3}+\frac{2}{\pi})
+    \nonumber
+\end{equation}
+\begin{equation}
+    s_2(t)=sin(\frac{\pi}{3}\cdot(t-1)+\frac{-7\pi}{6})
+    \nonumber
+\end{equation}
+\begin{equation}
+    s_2(t)=sin(\frac{\pi}{3}t-\frac{\pi}{3}-\frac{7\pi}{6})
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(\frac{\pi}{3}t-\frac{2\pi}{6}-\frac{7\pi}{6})
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(\frac{\pi}{3}t-\frac{9\pi}{6})
+    \nonumber
+\end{equation}
+\begin{equation}
+    sin(\frac{\pi}{3}t-\frac{3\pi}{2})
+    \nonumber
+\end{equation}
+\begin{equation}
+    \Delta=\frac{pi}{2}-(-\frac{2\pi}{2})=\frac{\pi}{2}+\frac{3\pi}{2}=\frac{4\pi}{2}=2\pi
+    \nonumber
+\end{equation}\\[10pt]
+
+\textbf{Fall2:}
+\begin{equation}
+    s_1(t)=cos[\frac{3pi}{4}\cdot(t-\frac{1}{2})+\frac{\pi}{4}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    s_2(t)=sin[\frac{11\pi}{4}\cdot(t-1)+\frac{3\pi}{8}]
+\end{equation}
+Mit $\omega_1\neq\omega_2$ ist eine zwischen Beide Wellen unterschiedliche Periodendauer $T=\frac{2\pi}{\omega}$ vorhanden, was unterschiedlich schnelle und demnach bereits nicht-identische Wellen impliziert.\\[10pt]
+
+\textbf{Fall3:}
+\begin{equation}
+    s_1(t)=cos[\frac{3}{4}\cdot(t-\frac{1}{2})+\frac{1}{4}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =cos(\frac{3}{4}t-\frac{1}{8})
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(\frac{3}{4}t-\frac{1}{8}+\frac{2}{\pi})
+    \nonumber
+\end{equation}
+\begin{equation}
+    s_2(t)=sin[\frac{3}{4}\cdot(t-1)+\frac{13}{8}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(\frac{3}{4}t-\frac{19}{8})
+\end{equation}
+\begin{equation}
+    \Delta=-\frac{1}{8}-\frac{19}{8}=-\frac{20}{8}=-\frac{5}{2}\neq2\pi k,k\in\mathbb{Z}
+\end{equation}\\[10pt]
+
+\textbf{c)}
+    \begin{center}        
+        \textbf{Matlab:} \\
+        \lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{4.1.3/v1413a.m}
+        \lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{4.1.3/v1413b.m}
+    \end{center}
+    
+    \begin{center}
+        Matlab-Simulation a)\\
+        \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413af1.eps}
+        \caption{a1}
+        \end{figure}
+        \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413af2.eps}
+        \caption{a2}
+        \end{figure}
+        \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413af3.eps}
+        \caption{a3}
+        \end{figure}
+        \newpage
+        Matlab-Simulation b)\\
+                \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413bf1.eps}
+        \caption{b1}
+        \end{figure}
+        \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413bf2.eps}
+        \caption{b2}
+        \end{figure}
+        \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.8\textwidth, page=1]{4.1.3/v1413bf3.eps}
+        \caption{b3}
+        \end{figure}
+    \end{center}
+    
+% Hier kommt alles zu 4.1.4
+\subsubsection{Überlagerung harmonischer Signale}
+\begin{equation}
+    s_1(t)=\hat{s}\cdot sin(\omega_1\cdot t+\theta_1)
+    %WIE MACH ICH DAS ^???????
+    %AAAA so mach ich das
+    \nonumber
+\end{equation}
+\begin{equation}
+    s_2(t)=\hat{s}\cdot sin(\omega_2\cdot t+\theta_2)
+    \nonumber
+\end{equation}\\[10pt]
+a)
+\begin{equation}
+    s(t)=s_1(t)+s_2(t)
+    \nonumber
+\end{equation}\\[10pt]
+b)
+\begin{equation}
+    s(t)=s_1(t)\cdot s_2(t)
+    \nonumber
+\end{equation}\\[10pt]
+
+\textbf{P1}\\[10pt]
+a)
+\begin{equation}
+    s(t)=1\cdot sin(2\cdot\pi\cdot1\cdot t+0)+1\cdot sin(2\cdot\pi\cdot1\cdot t+0)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =2\cdot sin(2\pi t)
+\end{equation}\\[10pt]
+b)
+\begin{equation}
+    1\cdot sin(2\cdot\pi\cdot1\cdot t+0)\cdot1\cdot sin(2\pi\cdot1\cdot t+0)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(2\pi t)\cdot sin(2\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\sin^2(2\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{2}[1-cos(4\pi t)]
+\end{equation}\\[10pt]
+
+\textbf{P2}\\[10pt]
+a)
+\begin{equation}
+    s(t)=1\cdot sin(2\pi\cdot1\cdot t+\frac{\pi}{8})+1\cdot sin(2\pi\cdot t+0)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(2\pi t+\frac{\pi}{8})+sin(4\pi t)
+    \nonumber
+\end{equation}\\[10pt]
+b)
+\begin{equation}
+    s(t)=1\cdot sin(2\pi\cdot1\cdot t+\frac{\pi}{8})\cdot1\cdot sin(2\pi\cdot t+0)
+    \nonumber
+\end{equation}
+\begin{equation}
+    sin(2\pi t+\frac{\pi}{8})\cdot sin(4\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{1}{2}[cos(-2\pi t+\frac{\pi}{8})-cos(6\pi t+\frac{\pi}{8})
+    \nonumber
+\end{equation}\\[10pt]
+
+\textbf{P3}\\[10pt]
+a)
+\begin{equation}
+    1\cdot sin(2\cdot\pi\cdot1\cdot t+\frac{\pi}{4})+\frac{1}{2}sin(2\cdot\pi\cdot2\cdot t+0)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(2\pi t)+\frac{\pi}{4}+\frac{1}{2}sin(4\pi t)
+\end{equation}\\[10pt]
+b)
+\begin{equation}
+    sin(2\pi t+\frac{\pi}{4})\cdot sin(4\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{4}[cos(-2\pi t+\frac{\pi}{4})-cos(6\pi t+\frac{\pi}{4})]
+    \nonumber
+\end{equation}\\[10pt]
+%digga es ist 5:30 ich kann das alles nicht mehr
+
+\textbf{P4}\\[10pt]
+a)
+\begin{equation}
+   s(t)=1\cdot sin(2\cdot\pi\cdot1\cdot t+\pi)+1\cdot sin(2\cdot\pi\cdot4\cdot t+0)
+   \nonumber
+\end{equation}
+\begin{equation}
+    =sin(2\pi t\pi)+sin(8\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =-sin(2\pi t\pi)+sin(8\pi t)
+    \nonumber
+\end{equation}\\[10pt]
+b)
+\begin{equation}
+    s(t)=-sin(2\pi t)\cdot sin(8\pi t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{2}[cos(6\pi t)-cos(10\pi t)]
+    \nonumber
+\end{equation}\\[10pt]
+
+\subsubsection{Kenngröße eines periodischen Signals- A}
+
+\begin{equation}
+    s_{0G}=\frac{\sqrt{3}}{2};\hat{s_0}=1;T_0=2\pi
+    \nonumber
+\end{equation}\\[10pt]
+\textbf{a)}
+%Ich weiß nicht, ob ich da noch eine Rechnung eintragen soll. Ich mach erstmal den Rest
+\begin{equation}
+    s(t)=s_{0G}=\hat{s}\cdot sin(\omega t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    \overline{s}=\frac{1}{T}\int_{t_0}^{T}s(t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}s_{0G}\cdot T+\int_{t_0}^{T}\hat{s}\cdot sin(\omega t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =s_{0G}\cdot T+\hat{s}[-\frac{1}{\omega}cos(\omega t)]_{t_0}^{T}
+    \nonumber
+\end{equation}
+\begin{equation}
+    =s_{0G}\cdot T+\frac{\hat{s}}{\omega}[cos(\omega T)-cos(\omega 0)]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =s_{0G}\cdot T+\frac{\hat{s}}{\omega}[cos(\frac{2\pi}{2\pi}2\pi)-cos(0)]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}s_{0G}\cdot T+\frac{\hat{s}}{\omega}(1-1)
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{1}{T}s_{0G}\cdot T+\frac{\hat{s}}{\omega}\cdot0
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{1}{T}s_{0G}\cdot T+0
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{s_{0G}\cdot T}{T}=s_{0G}=\frac{\sqrt{3}}{2}
+    \nonumber
+\end{equation}
+Der Gleichwert einer Sinusschwingung entspricht seinem Ruhezustand bzw. der x-Achse, um die sie schwingt. In diesem Fall gilt daher:
+\begin{equation}
+    \overline{s}=s_{0G}=\frac{\sqrt{3}}{2}
+    \nonumber
+\end{equation}\\[10pt]
+
+\textbf{b)}\\[10pt]
+\begin{equation}
+    s(t)=s_{0G}+\hat{s}_0\cdot sin(\omega t)=\frac{\sqrt{3}}{2}+sin(\omega t)
+    \nonumber
+\end{equation}\\[10pt]
+
+%Nullstellen fuer b)
+\begin{equation}
+    Nullstellen \space N_1 und\space N_2:
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{\sqrt{3}}{2}\cdot sin(t)=0;|-\frac{\sqrt{3}}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    =sin(t)=-\frac{\sqrt{3}}{2}=sin(60^\circ)=sin(\frac{\pi}{3})
+    \nonumber
+\end{equation}
+\begin{equation}
+    N_1=\pi+\frac{\pi}{3}=\frac{3\pi}{3}+\frac{\pi}{3}=\frac{4\pi}{3}
+    \nonumber
+\end{equation}
+\begin{equation}
+    N_2=2\pi-\frac{\pi}{3}=\frac{6\pi}{3}-\frac{\pi}{3}=\frac{5\pi}{3}
+    \nonumber
+\end{equation}
+\begin{equation}
+    N_1=\frac{4\pi}{3};N_2=\frac{5\pi}{3}
+    \nonumber
+\end{equation}\\[10pt]
+
+%Funktion in pos und neg aufteilen
+\begin{equation}
+    |\overline{s}|=s(t):I_{pos}=[0;\frac{4\pi}{3}];[\frac{5\pi}{3};2\pi]
+    \nonumber
+\end{equation}
+\begin{equation}
+    |\overline{s}|=-s(t):I_{neg}=[\frac{4\pi}{3};\frac{5\pi}{3}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    |\overline{s}|=\frac{1}{T}[\int_{pos}s(t)dt+\int_{neg}(-s(t))dt]
+    \nonumber
+\end{equation}\\[10pt]
+
+\begin{equation}
+    Gesamtflaeche:
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}[\int_0^Ts(t)dt]=\frac{1}{T}[\overline{s}\cdot T]=\frac{1}{T}[\frac{\sqrt{3}}{2}\cdot2\pi]=\frac{1}{T}[\pi\sqrt{3}]
+    \nonumber
+\end{equation}\\[10pt]
+
+%auf s_{neg} umformen und dann s_{neg} errechnen
+\begin{equation}
+    |\overline{s}|=\frac{1}{T}[S_{pos}+|S_{neg}|]=\frac{1}{T}[S_{pos}-S_{neg}]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}[(\pi\sqrt{3}-S_{neg})-S_{neg}]=\frac{1}{T}[\pi\sqrt{3}-2\cdot S_{neg}]
+    \nonumber
+\end{equation}\\[10pt]
+
+\begin{equation}
+    S_{neg}=\int_\frac{4\pi}{3}^\frac{5\pi}{3}s(t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\int_\frac{4\pi}{3}^\frac{5\pi}{3}(\frac{\sqrt{3}}{2}+sin(t))dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =[\frac{\sqrt{3}}{2}-cos(t)]_\frac{4\pi}{3}^\frac{5\pi}{3}
+    \nonumber
+\end{equation}
+\begin{equation}
+    S_{neg1}=\frac{\sqrt{3}}{2}\cdot\frac{5\pi}{3}-cos(\frac{5\pi}{3})=\frac{5\pi\sqrt{3}}{6}-\frac{1}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    S_{neg2}=\frac{\sqrt{3}}{2}\cdot\frac{4\pi}{3}-cos(\frac{4\pi}{3})=\frac{4\pi\sqrt{3}}{6}-(-\frac{1}{2})=\frac{4\pi\sqrt{3}}{6}+\frac{1}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    S_{neg}=S_{neg1}-S_{neg2}=(\frac{5\pi\sqrt{3}}{6}-\frac{1}{2})-(\frac{4\pi\sqrt{3}}{6})=\frac{\pi\sqrt{3}}{6}-1
+    \nonumber
+\end{equation}\\[10pt]
+
+%|s| mit S_neg aussrechnen
+\begin{equation}
+    |\overline{s}|=\frac{1}{T}[\pi\sqrt{3}-2\cdot(\frac{\pi\sqrt{3}}{6}-1)]=\frac{1}{T}[\pi\sqrt{3}-\frac{2\pi\sqrt{3}}{6}+2]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}[\pi\sqrt{3}-\frac{\pi\sqrt{3}}{3}+2]=\frac{1}{T}[\frac{3\pi\sqrt{3}-\pi\sqrt{3}}{3}+2]=\frac{1}{T}[\frac{2\pi\sqrt{3}}{3}+2]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{2\pi}(\frac{2\pi\sqrt{3}}{3}+2)=\frac{2\pi\sqrt{3}}{6\pi}+\frac{2}{2\pi}=\frac{\sqrt{3}}{3}+\frac{1}{\pi}
+    \nonumber
+\end{equation}
+%LOESUNG
+\begin{equation}
+    \approx0.89566
+    \nonumber
+\end{equation}\\[10pt]
+%H E I L I G E      S C H E I S S E
+
+\textbf{c)}
+\begin{equation}
+    S=\sqrt{\frac{1}{T}\int_0^T[s(t)]^2dt}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \hat{s}=1
+    \nonumber
+\end{equation}
+\begin{equation}
+    s(t)=\frac{\sqrt{3}}{2}+sin(t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    [s(t)]^2=(\frac{\sqrt{3}}{2}+sin(t))^2
+    \nonumber
+\end{equation}
+\begin{equation}
+    =(\frac{\sqrt{3}}{2})^2+2\cdot\frac{\sqrt{3}}{2}\cdot sin(t)+[sin(t)]^2
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{3}{4}+\frac{2\cdot\sqrt{3}}{2}\cdot sin
+    (t)+sin^2(t)
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{3}{4}+\sqrt{3}sin(t)+sin^2(t)
+    \nonumber
+\end{equation}\\[5pt]
+
+\begin{equation}
+    Effektivwert\space ueber\space Mittelwerte\space ermitteln
+    \nonumber
+\end{equation}
+\begin{equation}
+    \overline{\frac{3}{4}}=\frac{3}{4}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \overline{\sqrt{\sqrt{3}sin(t)}}=\sqrt{3}\cdot\overline{\sqrt{sin(t)}}=\sqrt{3}\cdot0=0
+    \nonumber
+\end{equation}
+\begin{equation}
+    \overline{sin^2(t)}=\frac{1}{2}\hat{s}^2=\frac{1}{2}\cdot1^2=\frac{1}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \overline{[s(t)]^2}=\frac{3}{4}+0+\frac{1}{2}=\frac{3}{4}+\frac{2}{4}=\frac{5}{4}
+    \nonumber
+\end{equation}
+\begin{equation}
+    S=\sqrt{\frac{5}{4}}=\frac{\sqrt{5}}{\sqrt{4}}=\frac{\sqrt{5}}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \approx1.11803
+\end{equation}
+
+\textbf{d)} Überprüfung mit Matlab \lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor1a415d.m}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_415d.eps}
+    \caption{Sinusförmige Wechselgröße mit Gleichanteil}
+\end{figure}
+Matlab liefert als Ergebis:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+>> Labor1a415d
+Gleichwert    numerisch: 0.866025, theoretisch: 0.866025
+Gleichrichtw. numerisch: 0.895651, theoretisch: 0.866025
+Effektivwert  numerisch: 1.117967, theoretisch: 1.118034   
+\end{lstlisting}
+
+\subsubsection{Kenngröße eines periodischen Signals- B}
+% Hier kommt alles zu 4.1.6 
+\begin{equation}
+    N_1=\frac{\pi}{2};N_2=\frac{3\pi}{2};T=2\pi;\omega=\frac{2\pi}{T}=1;\hat{s}=\sqrt{2}
+\end{equation}
+
+\textbf{a)}
+\begin{equation}
+    \overline{s}=\frac{1}{T}\int_0^T\hat{s}\cdot cos(\omega t)dt=\frac{1}{T}\int_0^T\sqrt{2}\cdot cos(1\cdot t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{\hat{s}}{T}[\frac{1}{\omega}sin(t)]_0^T=\frac{\sqrt{2}}{\sqrt{2}}[sin(2\pi)-sin(0)]
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{\sqrt{2}}{\sqrt{2}}[0-0]=1\cdot0=0
+    \nonumber
+\end{equation}
+
+\textbf{b)}
+\begin{equation}
+    |\overline{s}|=\frac{1}{T}\cdot\int_0^T|s(t)|dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{T}\cdot\int_0^T|\hat{s}\cdot cos(t)|dt
+    \nonumber
+\end{equation}
+
+%Einteilung der Integrale
+\begin{equation}
+    Einteilung\space der\space Integrale
+    \nonumber
+\end{equation}
+\begin{equation}
+    X_1=\frac{1}{2\pi}\int_0^\frac{\pi}{2}\sqrt{2}\cdot cos(t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{1}{2\pi}[\sqrt{2}\cdot sin(t)]_0^\frac{\pi}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    =\frac{1}{2\pi}\cdot\sqrt{2}=\frac{\sqrt{2}}{2\pi}
+    \nonumber
+\end{equation}
+\begin{equation}
+    X_2=\frac{1}{2\pi}\int_\frac{\pi}{2}^\frac{3\pi}{2}\sqrt{2}\cdot cos(t)dt
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{1}{2\pi}[\sqrt{2}\cdot sin(t)]_\frac{\pi}{2}^\frac{3\pi}{2}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \frac{\sqrt{2}}{2\pi}-2\approx-1.77492
+    \nonumber
+\end{equation}
+\begin{equation}
+    X_3=\frac{\sqrt{2}}{2\pi}[\sqrt{2}\cdot sin(t)]_\frac{3\pi}{2}^{2\pi}
+    \nonumber
+\end{equation}
+\begin{equation}
+    |\overline{s}|=|X_1|+|X_2|+|X_3|=X_1-X_2+X_3\nonumber
+\end{equation}
+\begin{equation}
+    \frac{\sqrt{2}}{2\pi}-(-1.77492)+1=3
+\end{equation}
+
+\textbf{c)}
+\begin{equation}
+    S=\sqrt{\frac{1}{2\pi}\int_0^{2\pi}s^2(t)dt}=\sqrt{\frac{1}{2\pi}\int_0^{2\pi}(\hat{s}\cdot s(t))^2dt}
+    \nonumber
+\end{equation}
+\begin{equation}
+    [s(t)]^2=(\sqrt{2}\cdot cos(t))^2
+    \nonumber
+\end{equation}
+\begin{equation}
+    S_1=\sqrt{\frac{1}{2\pi}[sin(2t)]_0^\frac{\pi}{2}}
+    \nonumber
+\end{equation}
+\begin{equation}
+    \sqrt{\frac{1}{2\pi}\cdot\pi}=0.5
+\end{equation}
+\begin{equation}
+    S_1=\sqrt{\frac{1}{2\pi}[sin(2t)]_\frac{\pi}{2}^\frac{3\pi}{2}}=0
+    \nonumber
+\end{equation}
+\begin{equation}
+    S_1=\sqrt{\frac{1}{2\pi}[sin(2t)]_\frac{3\pi}{2}^{2\pi}}=0
+    \nonumber
+\end{equation}
+\begin{equation}
+    S=S_1+S_2+S_3=0.5
+    \nonumber
+\end{equation}
+
+\subsubsection{Einfache Integration von Signalen}
+
+% hier kommt alles zu 4.1.7
+\textbf{a)}
+\[
+y(t) = \int_{0}^{a} e^{-2t}\, dt
+\]
+\[
+y(t) = \left[ \left(-\tfrac{1}{2}\right) e^{-2t} \right]_{0}^{a}
+\]
+\[
+y(t) = -\tfrac{1}{2}(e^{-2a}-1)
+\]
+\[
+y(t) = \tfrac{1}{2}(1-e^{-2a})
+\]
+\textbf{b)}
+\[
+y(t) = \int_{2}^{\infty} e^{-3t}\, dt
+\]
+\[
+y(t) =
+\lim_{b \to \infty}(-\tfrac{1}{3}e^{-3b}+\tfrac{1}{3}(e^{-6})
+\]
+\[
+y(t) = \tfrac{1}{3}e^{-6}
+\]
+\textbf{c)}
+\[
+y(t) = \int_{0}^{a}(1-e^{-t})\cdot \sin(t)\, dt
+\]
+\[
+y(t) = \int_{0}^{a}\sin(t)dt-\int_{0}^{a}e^{-t}\sin(t)dt
+\]
+\[
+y(t)=-cos(a)+1-\int_{0}^{a}e^{-t}sin(t)dt
+\]
+\[
+\int_{0}^{a}e^{-t}\sin(t)dt=\tfrac{1}{2}-\cos(a)-\tfrac{e^{-a}}{2}(\sin(a)-\cos(a))
+\]
+\[
+y(t) = \tfrac{1}{2} - \cos(a) - \tfrac{e^{-a}}{2} (\sin(a) - \cos(a))
+\]
+
+\textbf{d)}
+\[
+y(t) = \int_{0}^{a}(1-e^{-t})^2 dt
+\]
+\[
+Y(x)= \int_{0}^{x}(y(\tau)d\tau
+\]
+Gesucht ist \(Y(a)\)
+\[
+y(t)= \int_{0}^{a}(1-2e^{-t} + e^{-2t}) dt
+\]
+\[
+Y(a) = \int_0^a 1 dt - 2\int_0^a e^{-t} dt + \int_0^a e^{-2t} dt
+\]
+\[
+I. \int_0^a 1 dt = [t]_0^a = a
+\]
+\[
+II. -2\int_0^a e^{-t} dt = -2[-e^{-t}]_0^a = 2[e^{-t}]_0^a = 2(e^{-a} - 1)
+\]
+\[
+III. \int_0^a e^{-2t} dt = [-\tfrac{1}{2}e^{-2t}]_0^a = -\tfrac{1}{2}(e^{-2a} - 1) = -\tfrac{e^{-2a}}{2} + \tfrac{1}{2}
+\]
+\[
+Y(a) = a + 2(e^{-a} - 1) - \tfrac{e^{-2a}}{2} + \tfrac{1}{2} = a - \tfrac{3}{2} + 2e^{-a} - \tfrac{e^{-2a}}{2}
+\]
+
+
+\subsubsection{Impulsschwerpunkt I}
+% Hier kommt alles zu 4.1.8
+\[
+s(t)=
+\begin{cases}
+0, & \text{for } t < 0,\\
+\dfrac{e}{2} t, & \text{for } 0 \le t < 2,\\
+-\dfrac{e}{4}\, t + \dfrac{3e}{2}, & \text{for } 2 \le t < 6.
+\end{cases}
+\]
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth, page=1]{Impulsschwerpunkt_1.png}
+    \caption{Impulsschwerpunkt 1}
+\end{figure}
+gesucht: Verzögerungszeit $t_d = \tfrac{m_1}{m_0}$
+
+\paragraph{$m_1$}
+\begin{align*}
+m_1
+&= \int_{0}^{6} t\,s(t)\,dt \\
+&= \int_{0}^{2} t\cdot \frac{\mathrm{e}}{2}\,t\,dt
+   + \int_{2}^{6} t\left(-\frac{\mathrm{e}}{4}\,t + \frac{3\mathrm{e}}{2}\right)\,dt \\
+&= \frac{\mathrm{e}}{2}\int_{0}^{2} t^{2}\,dt
+   - \frac{\mathrm{e}}{4}\int_{2}^{6} t^{2}\,dt
+   + \frac{3\mathrm{e}}{2}\int_{2}^{6} t\,dt \\
+&= \frac{\mathrm{e}}{2}\Bigl[\frac{t^{3}}{3}\Bigr]_{0}^{2}
+   - \frac{\mathrm{e}}{4}\Bigl[\frac{t^{3}}{3}\Bigr]_{2}^{6}
+   + \frac{3\mathrm{e}}{2}\Bigl[\frac{t^{2}}{2}\Bigr]_{2}^{6} \\
+&= \frac{4\mathrm{e}}{3} - \frac{52\mathrm{e}}{3} + 24\mathrm{e}
+ = 8\mathrm{e} \approx 21.7463.
+\end{align*}
+
+\paragraph{$m_0$}
+\begin{align*}
+m_0
+&= \int_{0}^{6} s(t)\,dt
+ = \int_{0}^{2} \frac{\mathrm{e}}{2}\,t\,dt
+   + \int_{2}^{6} \left(-\frac{\mathrm{e}}{4}\,t + \frac{3\mathrm{e}}{2}\right) dt \\
+&= \frac{\mathrm{e}}{2}\Bigl[\frac{t^{2}}{2}\Bigr]_{0}^{2}
+   - \frac{\mathrm{e}}{4}\Bigl[\frac{t^{2}}{2}\Bigr]_{2}^{6}
+   + \frac{3\mathrm{e}}{2}\,[t]_{2}^{6} \\
+&= \mathrm{e} + 2\mathrm{e} = 3\mathrm{e}.
+\end{align*}
+
+\paragraph{Verzögerungszeit}
+\[
+t_d = \frac{m_1}{m_0} = \frac{8\mathrm{e}}{3\mathrm{e}} = \frac{8}{3} \approx 2.6667
+\]
+
+
+\subsubsection{Impulsschwerpunkt II}
+Gegeben ist folgende Impulsantwort:  
+\[
+s(t)=
+\begin{cases}
+0, & t < 0,\\[6pt]
+1.1515 \, e \, \bigl(-e^{-t}+1\bigr), & 0 \le t < 2,\\[6pt]
+-\frac{e}{4}\, t + \frac{3e}{2}, & 2 \le t < 6.
+\end{cases}
+\]
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth, page=1]{BeispielProtokoll_Kesseler/Impulsschwerpunkt2.png}
+    \caption{Impulsschwerpunkt 2}
+\end{figure}   
+Gesucht: Verzögerungszeit  \[
+t_d = \frac{m_1}{m_0}.
+\]
+\paragraph{$m_0$}
+\begin{align*}
+m_0
+&= \int_{0}^{6} s(t)\,dt \\
+&= \int_{0}^{2} 1.1515\,\mathrm{e}\,\left(-\mathrm{e}^{-t} + 1\right)\,dt
+   + \int_{2}^{6} \left(-\frac{\mathrm{e}}{4}\,t + \frac{3\mathrm{e}}{2}\right) dt \\
+&= 1.1515 \cdot \mathrm{e}\,(-\mathrm{e}^{-2} + 2) + \left[ -\frac{\mathrm{e}}{4}\, t^{2} + \frac{3\mathrm{e}}{2}\, t \right]_{2}^{6} \\ 
+&=3{,}55 + 5{,}44 \approx 8{,}98
+\end{align*} 
+
+\paragraph{$m_1$}
+\begin{align*}
+m_1
+&= \int_{0}^{6} t\,s(t)\,dt \\
+&= \int_{0}^{2} t \cdot 1.1515\,\mathrm{e}\,\left(-\mathrm{e}^{-t} + 1\right)\,dt
+   + \int_{2}^{6} t \left(-\frac{\mathrm{e}}{4}\,t + \frac{3\mathrm{e}}{2}\right) dt \\
+&= 1.1515 \cdot \mathrm{e}\,(-\mathrm{e}^{-2} + 2) + \left[ -\frac{\mathrm{e}}{4}\, t^{2} + \frac{3\mathrm{e}}{2}\, t \right]_{2}^{6} \\
+&= 4{,}401 + 18{,}122 \approx 22{,}522
+\end{align*}
+
+\paragraph{Verzögerungszeit} 
+\[
+t_d = \frac{m_1}{m_0} = \frac{22{,}522}{8{,}98} 
+=2{,}50
+\]
+\subsubsection{Impulsschwerpunkt III}
+
+Gegeben ist folgendes Signal: 
+\[
+s(t)=
+\begin{cases}
+0, & t < 0,\\[6pt]
+\frac{1}{2}\, t^{3}, & 0 \le t < 2,\\[6pt]
+\dfrac{2^{6}}{t^{4}}, & 2 \le t < 6.
+\end{cases}
+\]
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth, page=1]{BeispielProtokoll_Kesseler/impulsschwerpunkt3.png}
+    \caption{Impulsschwerpunkt 3}
+\end{figure}  
+Zu berechnen sind: \\ 
+
+a) \textbf{die Fläche unter der Funktion im Intervall [0,6]} 
+
+die Fläche(Impuls) ist so definiert: 
+\[
+m_0 = \int_{0}^{6} s(t)\, dt
+    = \int_{0}^{2} \frac{1}{2} t^{3}\, dt
+    + \int_{2}^{6} \frac{64}{t^{4}}\, dt .
+\]
+\[
+\int_{0}^{2} \frac{1}{2} t^{3}\, dt
+= \frac{1}{2} \left[ \frac{t^{4}}{4} \right]_{0}^{2}
+= \frac{1}{2} \left( \frac{16}{4} - 0 \right)
+= 2
+\]
+\[
+\int_{2}^{6} \frac{64}{t^{4}}\, dt
+= 64 \cdot \int_{2}^{6} t^{-4}\, dt
+= 64 \cdot \left[ \frac{t^{-3}}{-3} \right]_{2}^{6} \\  
+= 64 \cdot \left( -\frac{1}{3 \cdot 6^{3}} + \frac{1}{3 \cdot 2^{3}} \right)
+\]  \\ 
+\[
+= 64 \cdot \left( -\frac{1}{648} + \frac{1}{24} \right)
+= 64 \cdot \left( \frac{27 - 1}{648} \right)
+= 64 \cdot \frac{26}{648}
+= \frac{1664}{648}
+= \frac{208}{81}
+\]  \\ 
+
+\[
+\Rightarrow\; m_0
+= 2 + \frac{208}{81}
+= \frac{162 + 208}{81}
+= \frac{370}{81}
+\] \\ 
+b) \textbf{die Verzögerungszeit $t_d$ mittels Impulsschwerpunkt.}  \\ 
+
+$t_d = \frac{m_1}{m_0}$ \\
+Berechnung des Moments zum Ursprung m1: 
+\[
+m_1 = \int_{0}^{6} t \cdot s(t)\, dt
+    = \int_{0}^{2} t \cdot \frac{1}{2} t^{3}\, dt
+    + \int_{2}^{6} t \cdot \frac{64}{t^{4}}\, dt
+    = \int_{0}^{2} \frac{1}{2} t^{4}\, dt
+    + \int_{2}^{6} \frac{64}{t^{3}}\, dt.
+\] \\ 
+\[
+\int_{0}^{2} \frac{1}{2} t^{4}\, dt
+= \frac{1}{2} \left[ \frac{t^{5}}{5} \right]_{0}^{2}
+= \frac{1}{2} \cdot \frac{32}{5}
+= \frac{16}{5}
+\]  \\  
+\[
+\int_{2}^{6} \frac{64}{t^{3}}\, dt
+= 64 \left[ \frac{t^{-2}}{-2} \right]_{2}^{6}
+= 64 \left( -\frac{1}{2 \cdot 36} + \frac{1}{2 \cdot 4} \right)
+= 64 \left( \frac{1}{8} - \frac{1}{72} \right)
+= 64 \cdot \frac{9 - 1}{72}
+= 64 \cdot \frac{8}{72}
+= \frac{512}{72}
+= \frac{64}{9}
+\] \\ 
+\[
+\Rightarrow\; m_1
+= \frac{16}{5} + \frac{64}{9}
+= \frac{144 + 320}{45}
+= \frac{464}{45}
+\]
+\paragraph{Verzögerungszeit:}  
+\[
+t_d = \frac{m_1}{m_0}
+= \frac{464}{45} \cdot \frac{81}{370}
+= \frac{464 \cdot 81}{45 \cdot 370}
+= \frac{37632}{16650}
+= \frac{6272}{2775}
+\approx 2.26
+\]
+
+
+
+
+
+
+
+
+
+
+
+% Hier kommt alles zu 4.1.10
+
+\end{document}

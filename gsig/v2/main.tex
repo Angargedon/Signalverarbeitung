@@ -1,0 +1,375 @@
+%% Basierend auf: Protokoll-Beispiel für den Kurs "Grundlagen der Signalverarbeitung"
+
+\documentclass[11pt, a4paper]{article}
+
+\usepackage{bhtProtokoll,amsmath,amssymb,amsfonts}
+\usepackage{matlab-prettifier}
+\usepackage{bhtProtokoll}
+\usepackage{graphicx} 
+\usepackage{comment}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{listings}
+\usepackage{xcolor}
+\lstdefinestyle{Matlab-Pyglike}{
+    language=Matlab,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    rulecolor=\color{black},
+    breaklines=true,
+    showstringspaces=false,
+    tabsize=4
+}
+
+
+%% Titel belegen
+\date{\today}
+
+\labtitle {Labor Signalverarbeitung}
+\title{Laborübung 2}
+\subtitle{Diskrete Signale}
+
+\author{Anton Blum - Matr. Nr.: 950891\\ Leonel Richcard Djougue Lekeufack - Matr. Nr.: 948041\\ Angar Ebrahim Khl - Matr. Nr.: 922101}
+
+\supervisor{Prof.~Dr.-Ing.~W.~Kesseler}
+
+% Beginn Dokument
+\begin{document}
+
+\thispagestyle{empty}
+\maketitle
+\pagestyle{fancy}
+\vspace{1cm}
+\tableofcontents
+
+\clearpage
+\setcounter{section}{4} % In den Kapiteln 1..2 gab es keine Aufgaben
+\section{Diskrete Signale}
+\setcounter{subsection}{3}
+
+
+
+
+\subsection{Impulskamm und diskrete Impulsfolge}
+% 5.4
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{v2/v2514.m}
+\clearpage
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f1.pdf}
+    \caption{Impulskamm}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f2.pdf}
+    \caption{Impulsfolge}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f3.pdf}
+    \caption{Interpolierter Sinus}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f4.pdf}
+    \caption{Interpolierter Sinus 'nearest'}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f5.pdf}
+    \caption{Interpolierter Sinus 'linear'}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f6.pdf}
+    \caption{Interpolierter Sinus 'pchip'}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{v2/v2514f7.pdf}
+    \caption{Interpolierter Sinus 'spline'}
+\end{figure}
+
+\clearpage
+
+\subsection{Simulierte Impulsfolgen}
+% 5.5
+Gegeben ist der simulierte Impuls \textbf{RLC\_Impulse\_1} als txt-Datei. Die Datei enthält Zeit- und Amplitudenwerte.\\
+\textbf{a)}\\ 
+Schreiben Sie eine Matlab-Routine zum Einlesen der Datei. Bestimmen Sie die Dimension der txt-Datei. Lesen Sie den Zeitvektor und den Amplitudenvektor jeweils separat aus und stellen Sie den Impuls als gewichtete Impulsfolge graphisch dar\\
+Matlab-Code:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_5.m}
+Die Dimension der txt-Datei beträgt 223x2
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_55a.eps}
+    \caption{gewichtete Impulsfolge}
+\end{figure}
+
+\textbf{b)}\\
+Zur Bewertung des Zeitvektors bilden Sie die erste Ableitung des Zeitvektors. Was fällt auf?\\
+Ausgabe des Matlab-Codes:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+dt_min  = 3.1411421279e-10
+dt_max  = 0.0001
+dt_mean = 4.5045045045e-06
+max. Abweichung von dt_mean: 9.54954954955e-05
+\end{lstlisting}
+
+Die Abtastzeit ist nicht konstant ("nicht äquidistant").
+
+\textbf{c)}\\
+Finden Sie eine Matlab-Routine zur Interpolation und wandeln Sie den Amplitudenvektor in eine äquidistante Impulsfolge um.\\
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_55c.eps}
+    \caption{Interpolierte äquidistante Impulsfolge}
+\end{figure}
+\clearpage
+%
+%
+%
+%
+%
+%
+
+\subsection{Klingelton}
+%5.6
+Gegeben ist der Klingelton \textbf{ring.wav}\\
+\textbf{a)}\\
+Schreibe Sie eine Matlab-Routine zum einlesen der Datei. Stellen Sie den Amplitudenvektor als Signal dar.\\
+Matlab-Code:
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_6.m}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_56a.eps}
+    \caption{Ampitudenvektor als Signal}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_56a_zoom.eps}
+    \caption{Ampitudenvektor als Signal im Zoom}
+\end{figure}
+\clearpage
+
+\textbf{b)}\\ 
+Bestimmen Sie die Abtastfrequenz fs.\\
+Ausgabe Matlab-Code:
+\begin{lstlisting}[frame=single,numbers=left,style=Matlab-Pyglike]
+Abtastfrequenz fs: 11025.00 Hz
+\end{lstlisting}
+
+\textbf{c)}\\
+Finden Sie eine Matlab-Routine zur Interpolation und wandeln Sie das Signal in eine Ton mit höherer Abtastrate dar (fs,neu = 2 · fs).
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth, page=1]{Figure_56c_zoom.eps}
+    \caption{höhere Abtastrate}
+\end{figure}
+
+
+
+
+
+
+%
+%
+%
+\clearpage
+\subsection{Diskretisierung (A/D-Wandlung)}
+Gegeben ist die Matlab-Routine ⟨quant2c⟩.
+
+a) Wie werden in Matlab
+m-Code Funktionen aufgerufen.  \\ 
+Eine m-Funktion wird im Matlab wie folgt difiniert : \\
+Zunächst muss der Ordner, in dem sich die Funktionsdatei befindet, dem MATLAB-Suchpfad 
+hinzugefügt werden, sofern er nicht mit dem aktuellen Projektverzeichnis übereinstimmt:
+
+\begin{verbatim}
+addpath('Pfad/zur/Funktionsdatei')
+\end{verbatim}
+
+Anschließend kann die Funktion mit den benötigten Eingabeparametern aufgerufen und das
+Ergebnis einer Variablen zugewiesen werden:
+
+\begin{verbatim}
+output = Funktion(Parameter1, Parameter2, Parameter3, ...);
+\end{verbatim}
+
+Der Funktionsname entspricht dabei dem Namen der zugehörigen \texttt{.m}-Datei, und die Anzahl
+sowie Art der Parameter hängen von der jeweiligen Funktionsdefinition ab. \\
+
+b) Definieren Sie ein Sinussignal mit $s(t_n) = \sin(\pi n)$ für $n = -1 : 0.001 : 1$. Stellen Sie das
+Sinussignal anschließend in MATLAB dar.
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Sinussignal.m} 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{sinus.png}
+    \caption{Darstellung des Sinussignals in MATLAB}
+    \label{fig:sinus}  
+\end{figure}
+
+\newpage
+ c) Nutzen Sie die Funktion \texttt{quant2c} zur Quantisierung des Sinussignals für 
+$w \in \{2,3,4,5,6,7,8\}$ und bestimmen Sie jeweils den Quantisierungsfehler. \\ 
+
+\paragraph{}
+Quantisierung des Sinussignals und Bestimmung der Quantisierungs-
+fehler
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_7c.m}
+\clearpage
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\textwidth]{Figure1.png}
+    \caption{Originale und quantizierte Signale mit w = 2}
+    \label{fig:sinus}  
+\end{figure}
+
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{Figure2.png}
+    \caption{ Fehler mit w = 2}
+    \label{fig:sinus}  
+\end{figure}  
+
+\newpage
+
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{F8.png}
+    \caption{  Originale und quantizierte Signale mit w = 8}
+    \label{fig:sinus}  
+\end{figure}
+
+
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{f82.png}
+    \caption{ Fehler mit w = 8}
+    \label{fig:sinus}  
+\end{figure}
+\newpage 
+
+\paragraph{}Erweiterung mit Floor Modus\\ 
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_7c2.m}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{fl1.png}
+    \caption{ Originale und quantizierte Signale mit w = 2}
+    \label{fig:sinus}  
+\end{figure}
+\newpage 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{fl12.png}
+    \caption{ Fehler mit w = 2}
+    \label{fig:sinus}  
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{fl8.png}
+    \caption{ Originale und quantizierte Signale mit w = 8}
+    \label{fig:sinus}  
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{fl82.png}
+    \caption{ Fehler mit w = 8}
+    \label{fig:sinus}  
+\end{figure} 
+
+\clearpage
+
+\paragraph{}
+Quantisierung und Fehleranalyse eines Klingeltons mit variablen Bit-
+Tiefe (w = 2–8) \\ 
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_7d.m} 
+
+\clearpage
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{t1.png}
+    \caption{ Originale und quantisierte Signale mit w = 2}
+    \label{fig:sinus}  
+\end{figure} 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{t12.png}
+    \caption{Fehler mit w = 2}
+    \label{fig:sinus}  
+\end{figure} 
+\newpage 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{t8.png}
+    \caption{ Originale und quantisierte Signale mit w = 8}
+    \label{fig:sinus}  
+\end{figure} 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{t82.png}
+    \caption{  Fehler mit w = 8}
+    \label{fig:sinus}  
+\end{figure} 
+
+\newpage
+
+\paragraph{}Quantisierung und Fehleranalyse eines Klingeltons mit variablen Bit-Tiefe (w = 2–8)  \\
+
+\lstinputlisting[frame=single,numbers=left,style=Matlab-Pyglike]{Labor2_5_7d2.m}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{q.png}
+    \caption{Originale und quantisierte Signale mit w = 2}
+    \label{fig:sinus}  
+\end{figure} 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{q2.png}
+    \caption{Fehler mit w = 2}
+    \label{fig:sinus}  
+\end{figure}
+
+\newpage 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{q21.png}
+    \caption{ Originale und quantisierte Signale mit w = 8}
+    \label{fig:sinus}  
+\end{figure} 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=\textwidth]{q22.png}
+    \caption{Fehler mit w = 8}
+    \label{fig:sinus}  
+\end{figure} 
+\clearpage
+
+
+
+\end{document}

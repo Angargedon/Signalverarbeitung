@@ -1,0 +1,186 @@
+%%
+%%	bhtProtokoll.sty
+%%
+%%	Dokumentklasse fuer Protokoll der Berliner Hochschule für Technik Berlin
+%%	S. Tschirley 2021
+%%
+%%      [V0.1 2020] Initiale Testversion 
+%%      [V1.0 2021] Namensänderung und neues Corporate Design
+%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Identification
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bhtProtokoll}[2021/10/01 v1.0 BHT Protokoll-Style]
+\message{2021/10/01 v1.0 BHT-Protokoll-Style, S. Tschirley, tschirley@beuth-hochschule.de}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Einbinden aller benoetigten Pakete
+\RequirePackage{ifthen,ifluatex,ifpdf} 
+\RequirePackage{graphicx}                         %% Einbinden von Grafiken
+\RequirePackage{array, tabularx}                  %% Tabellenerweiterungen
+\RequirePackage{multicol}                         %% dto.
+\RequirePackage{xcolor}                           %% Farbgebung im Text
+%\RequirePackage[thinspace]{SIUnitx}               %% Einheiten beim Namen nennen
+%\RequirePackage[xcolor]{changebar}                %% Changebars am Rand 
+
+
+%% Eingabe
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[ngermanb]{babel}
+\RequirePackage{ae,pifont}
+
+%% Standardschriftart für den Text festlegen: einfach eines aussuchen
+%%  nicht auf allen Systemen sind alle Schriften installiert, ggf. einfach alle
+%%  auskommentiert lassen, dann kommt die Standardschriftart
+%\RequirePackage{times}                           %% Standardfont: Times (PS)
+%\RequirePackage{utopia}                          %% Standardfont: Utopia
+%\Requirepackage{arial}                           %% Standardfont: Arial
+%\RequirePackaga{palatino}                        %% Standardfont: Palatino-Familie
+\RequirePackage{libertine}                       %% Standardfont: Linux Libertine
+
+%% Mathematik Zusatzpakete
+\RequirePackage{amssymb, amsmath}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Farbdefinitionen
+\xdefinecolor{bhtGray}{rgb}{0.333, 0.333, 0.333}     % BHT Dark Gray, Logo, Text
+\xdefinecolor{bhtTurquoise}{rgb}{0, 0.627, 0.666}    % BHT Turquoise
+\xdefinecolor{bhtCyan}{rgb}{0, 0.627, 0.666}         % BHT Turquoise  
+\xdefinecolor{bhtYellow}{rgb}{1, 0.788, 0}           % BHT Yellow (vivid orange)
+\xdefinecolor{bhtRed}{rgb}{0.918, 0.231, 0.025}      % BHT Rot (vivid red)
+\xdefinecolor{bhtBlue}{rgb}{0, 0.259, 0.510}         % BHT Dunkelblau (darkblue)
+
+\xdefinecolor{priColor}{rgb}{0.333, 0.333, 0.333}    % BHT Dark Gray, Logo, Text
+\xdefinecolor{secColor}{rgb}{0, 0.259, 0.510}        % BHT Dunkelblau (darkblue)
+
+\newcommand{\headcolor}{bhtGray}
+\newcommand{\alertcolor}{bhtRed}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Variablendefinition und deren Voreinstellung festlegen
+%
+\newcommand{\version}[1]   {\setboolean{@versionset}{true} 
+  \renewcommand{\theversion}{#1}} 
+\newcommand{\subtitle}[1]  {\renewcommand{\thesubtitle}{#1}}
+\newcommand{\labtitle}[1]  {\renewcommand{\thelabtitle}{#1}}
+\newcommand{\supervisor}[1]{\renewcommand{\thesupervisor}{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Internals
+\newcommand{\theversion}{0.0}
+\newcommand{\thelabtitle}{Laborveranstaltung eintragen}
+\newcommand{\thesubtitle}{Laborversuch Nummer eintragen}
+\newcommand{\thesupervisor}{Dozent eintragen}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Variablen
+\newboolean{@versionset}    \setboolean{@versionset}{true}
+\newboolean{@versionsdatum} \setboolean{@versionsdatum}{true}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Geometrisches ...
+\setlength\paperheight     {297mm}
+\setlength\paperwidth  	   {210mm}
+\setlength\headheight      {2ex}
+\setlength\headsep         {2ex}
+\setlength\footskip        {25\p@}
+\setlength\textwidth       {150mm}
+\setlength\textheight      {245mm}
+\setlength{\@tempdima}     {\paperwidth}
+\addtolength{\@tempdima}   {-2in}
+\addtolength{\@tempdima}   {-\textwidth}
+\setlength\oddsidemargin   {0.5\@tempdima}
+\setlength\evensidemargin  {\oddsidemargin}
+\setlength{\@tempdima}     {\paperheight}
+\addtolength{\@tempdima}   {-3in}
+\addtolength{\@tempdima}   {-\textheight}
+\setlength\topmargin       {.5\@tempdima}
+\setlength\footnotesep     {12\p@}
+\setlength{\skip\footins}  {10\p@ \@plus 2\p@ \@minus 4\p@}
+\setlength{\marginparsep}  {1pt}
+\setlength{\marginparwidth}{20mm}
+
+
+\if@titlepage
+\renewcommand\maketitle{
+  \begin{titlepage}
+    Hier kommt die Titelseite hin
+    \begin{tabular}[t]{c}
+      \@author
+    \end{tabular}\par}
+    \clearpage
+  \end{titlepage}
+}
+\else
+\renewcommand\maketitle{\par
+  \noindent
+  \begin{minipage}[t]{0.75\textwidth}
+    \vspace{0pt} % Dummy Zeile für Ausrichtung
+    \textcolor{priColor}{\bfseries\thelabtitle}\par%
+    \noindent\textcolor{priColor}{\rule{\textwidth}{0.5ex}}
+    %\vspace{1ex}
+    {\LARGE \@title\par}
+    \vspace{1ex}
+    {\large \thesubtitle \par}
+    \vspace{1ex}
+    \hspace{-1.25ex}\begin{tabular}[t]{l}
+      \@author\par
+    \end{tabular}\par
+    \par\noindent\textcolor{priColor}{\rule{\textwidth}{0.5ex}}
+    \vspace{1ex}
+    Betreuer: \thesupervisor
+  \end{minipage}
+  \hspace{0.05\textwidth}
+  \begin{minipage}[t]{0.2\textwidth}
+    \vspace{0pt} % Dummy Zeile für Ausrichtung
+    \begin{center}
+      \includegraphics[width=.8\textwidth]{BHT-Logo-Vertikal}
+    \end{center}
+        {\@date\par}
+        \ifthenelse{\boolean{@versionset}}
+          { {Version \theversion\par}}
+          {}          
+  \end{minipage}
+
+
+
+
+  %% \begin{center}
+  %%   \textcolor{priColor}{\thelabbtitle}\par%
+  %%   \hrulefill\par
+  %%   \vspace{1ex}
+  %%   {\LARGE \@title\par}
+  %%   \vspace{1ex}
+  %%   {\large \thesubtitle \par}
+  %%   \vspace{1ex}
+  %%   \begin{tabular}[t]{c}
+  %%     \@author 
+  %%   \end{tabular}\par
+  %%   \vspace{1ex}
+  %%   Betreuer:\thesupervisor
+  %% \end{center}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Seitenlayout
+\RequirePackage{fancyhdr}
+
+\renewcommand{\footrulewidth}{0.0pt}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\lhead[\thepage]{\slshape \rightmark}
+\chead{}
+\rhead[\slshape \leftmark]{\thepage}
+\lfoot[]{}
+\cfoot[]{\includegraphics[scale=0.5]{BHT-Elements-horizontal}}
+\rfoot[]{}
+
+\fancypagestyle{plain}{%
+  \fancyhf{} %
+  \renewcommand{\footrulewidth}{0.4pt}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\headheight=14pt	%% Unterdr"ucken von Overfull \vbox (1.59999pt too high) has.. 
